@@ -19,6 +19,8 @@ A single-file browser tool for editing an image at the pixel level and getting a
 
 **[Pattern Scan](pattern-scan/)** (`pattern-scan/index.html`): finds watermark-like ripples in one image or a stack of images, and removes them, saving JPG or PNG (Remove patterns panel under the verdict).
 
+**[Texture Harmonizer](texture-harmonizer/)** (`texture-harmonizer/index.html`): evens out uneven grain and local variance across an image, with a before/after view and JPG export under any filename.
+
 ## Views
 
 Original · Edited · Compressed (decoded from the actual JPEG) · Difference (×1–×16) · Grain map · Seam map · Edge map. Fit or 100% with panning.
